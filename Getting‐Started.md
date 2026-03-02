@@ -23,7 +23,7 @@ If a saved token exists, the app logs in automatically.
 4. Monitor progress in the progress bar and log area.
 
 ---
-![Animation](https://github.com/user-attachments/assets/321a1b04-59b5-4e76-9f61-841f0f461b78)
+
 
 
 ## 3) Play Last Downloaded File
