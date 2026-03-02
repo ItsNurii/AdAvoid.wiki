@@ -24,6 +24,9 @@ If a saved token exists, the app logs in automatically.
 3. Click **Go**.
 4. Monitor progress in the progress bar and log area.
 
+![Animation d](https://github.com/user-attachments/assets/629288ec-c092-4cb2-94e7-3fecbdf22e95)
+
+
 ---
 
 
