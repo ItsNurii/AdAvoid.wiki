@@ -11,6 +11,8 @@ Optional:
 
 If a saved token exists, the app logs in automatically.
 
+![Animation](https://github.com/user-attachments/assets/9b4fb907-6285-4dc3-ab0a-37744230c3b1)
+
 ---
 
 ## 2) Download a Video or Audio
