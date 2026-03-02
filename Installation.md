@@ -19,6 +19,7 @@ C:\Program Files\yt-dlp\
 
 or configure its path in:
 Edit → Preferences
+
 ![Animation](https://github.com/user-attachments/assets/321a1b04-59b5-4e76-9f61-841f0f461b78)
 
 ---
