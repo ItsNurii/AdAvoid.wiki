@@ -19,6 +19,7 @@ If you see authentication errors:
 - Log out and log in again
 
 ---
+<img width="1226" height="122" alt="Captura de pantalla 2026-03-03 210421" src="https://github.com/user-attachments/assets/f4c881ab-4d8a-45e7-a117-830588bceee4" />
 
 ## Nothing happens when clicking Go
 
