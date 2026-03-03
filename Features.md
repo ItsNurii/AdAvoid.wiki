@@ -35,6 +35,7 @@ Available actions:
 - Return
 
 ---
+![Animation details](https://github.com/user-attachments/assets/974aa6b7-f5ba-496c-99f8-7c0b449b5b2e)
 
 ## 4) Preferences Panel
 
