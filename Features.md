@@ -46,6 +46,7 @@ Options:
 - yt-dlp executable path
 - Speed configuration
 
+![Animation](https://github.com/user-attachments/assets/321a1b04-59b5-4e76-9f61-841f0f461b78)
 ---
 
 ## 5) Dark / Light Mode
