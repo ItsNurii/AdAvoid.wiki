@@ -60,6 +60,7 @@ Applies to:
 - Details panel
 - About dialog
 
+![Animation descarga](https://github.com/user-attachments/assets/782644dd-4c95-48e3-9f64-df198b702d15)
 ---
 
 ## 6) About Dialog
