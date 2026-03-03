@@ -30,7 +30,7 @@ Check:
 ---
 
 ## Details panel shows authentication error
-
+<img width="1226" height="122" alt="Captura de pantalla 2026-03-03 210421" src="https://github.com/user-attachments/assets/f4c881ab-4d8a-45e7-a117-830588bceee4" />
 You must be logged in to load remote media.
 
 Login again and press Refresh.
