@@ -51,3 +51,4 @@ In this panel you can:
 - Refresh list
 
 Use **Return** to go back.
+![Animation des](https://github.com/user-attachments/assets/fc8400cd-2c9a-45b8-89c0-7e80f72e76d9)
