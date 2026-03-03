@@ -72,3 +72,4 @@ Displays:
 - Author
 - Course
 - Resources used
+![Animation about](https://github.com/user-attachments/assets/44d33075-b560-4d98-af6a-bdf708f2262b)
